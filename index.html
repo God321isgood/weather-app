@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Now</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon-32x32.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="main.js" defer></script>
+
+</head>
+<body>
+    <main class="main-content">
+        <nav class="nav-section">
+            <div class="logo-container">
+                <img src="logo.svg" alt="Weather Now">
+            </div>
+            <button class="nav-button">
+                <img class="icon-units" src="icon-units.svg" alt="">
+                Units
+                <img class="icon-dropdown" src="icon-dropdown.svg" alt="">
+            </button>
+        </nav>
+
+        <header class="header-section"> 
+            <h1>How's the sky looking today?</h1>
+        </header>
+
+          <div class="search-container">
+                    <img src="icon-search.svg" tabindex="0" alt="">
+                    <input type="search" id="search-input" placeholder="Search for a place...">
+                    <button id="search-btn">Search</button>
+                </div>
+        
+                <!--DEFAULT STATE-->
+        <div id="weather-content" class="app-state">
+             <div class="content-wrapper">
+            <article class="main-weather-content">    
+                <section class="current-weather">
+                    <figure class="forecast-dashboard">
+                        <img src="bg-today-large.svg" alt="">
+                        <div class="forecast-info">
+                            <div class="location-date">
+                                <h2>Berlin, Germany</h2>
+                                <p>Tuesday, Aug 5, 2025</p>
+                            </div>
+                            <div class="current-condition">
+                                <img src="icon-sunny.webp" alt="">
+                                <h2 class="temperature">68°</h2>
+                            </div>
+                        </div>
+                    </figure>
+
+                    <div class="weather-details">
+                        <div class="details-grid">
+                            <div class="detail-card">
+                                <p>Feels Like</p>
+                                <p  class="card-info">64°</p>
+                            </div>
+                            <div class="detail-card">
+                                <p>Humidity</p>
+                                <p class="card-info">46%</p>
+                            </div>
+                            <div class="detail-card">
+                                <p>Wind</p>
+                                <p class="card-info">9 mph</p>
+                            </div>
+                            <div class="detail-card">
+                                <p>Precipitation</p>
+                                <p class="card-info">0 in</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="daily-forecast">
+                    <h2>Daily forecast</h2>
+                    <div class="daily-forecast-container">
+                        <div class="daily-grid">
+                            <div class="daily-card">
+                                <p class="day">Tue</p>
+                                <img src="icon-rain.webp" alt="">
+                                <div class="temps">
+                                    <p>68°</p>
+                                    <p>57°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Wed</p>
+                                <img src="icon-drizzle.webp" alt="">
+                                <div class="temps">
+                                    <p>70°</p>
+                                    <p>59°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Thu</p>
+                                <img src="icon-sunny.webp" alt="">
+                                <div class="temps">
+                                    <p>75°</p>
+                                    <p>55°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Fri</p>
+                                <img src="icon-partly-cloudy.webp" alt="">
+                                <div class="temps">
+                                    <p>77°</p>
+                                    <p>55°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Sat</p>
+                                <img src="icon-storm.webp" alt="">
+                                <div class="temps">
+                                    <p>70°</p>
+                                    <p>59°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Sun</p>
+                                <img src="icon-snow.webp" alt="">
+                                <div class="temps">
+                                    <p>77°</p>
+                                    <p>61°</p>
+                                </div>
+                            </div>
+
+                            <div class="daily-card">
+                                <p class="day">Mon</p>
+                                <img src="icon-fog.webp" alt="">
+                                <div class="temps">
+                                    <p>75°</p>
+                                    <p>59°</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+
+            <aside class="hourly-forecast">
+                <div class="hourly-forecast-header">
+                    <h2>Hourly forecast</h2>
+                    <button class="day-selector">
+                        Tuesday 
+                        <img src="icon-dropdown.svg" alt="">
+                    </button>
+                </div>
+
+                <div class="hourly-forecast-grid">
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-overcast.webp" alt="">
+                            <p>3 PM</p>
+                            </div>
+                           
+                            <p class="hourly-temp">68°</p>
+                        </div>
+                        
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-partly-cloudy.webp" alt="">
+                            <p>4 PM</p>
+                            </div>
+                           
+                             <p class="hourly-temp">68°</p>
+                        </div>
+                       
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-sunny.webp" alt="">
+                            <p>5 PM</p>
+                            </div>
+                            
+                             <p class="hourly-temp">68°</p>
+                        </div>
+                    
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-overcast.webp" alt="">
+                            <p>6 PM</p>
+                            </div>
+
+                            <p class="hourly-temp">66°</p>
+                        </div>
+                       
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-snow.webp" alt="">
+                            <p>7 PM</p>
+                            </div>
+                           
+                             <p class="hourly-temp">66°</p>
+                        </div>
+                       
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-fog.webp" alt="">
+                            <p>8 PM</p>
+                            </div>
+                            
+                             <p class="hourly-temp">64°</p>
+                        </div>
+                       
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-snow.webp" alt="">
+                            <p>9 PM</p>
+                            </div>
+                           
+                              <p class="hourly-temp">63°</p>
+                        </div>
+                      
+                    </div>
+
+                    <div class="hourly-card">
+                        <div class="time-weather">
+                            <div>
+                            <img src="icon-overcast.webp" alt="">
+                            <p>10 PM</p>
+                            </div>
+                           
+                            <p class="hourly-temp">63°</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </aside>
+        </div>
+        </div>
+       
+        <!--LOADING STATE-->
+        <div class="app-state state-hidden" id="loading-state">
+            <div class="state-content">
+                <div class="loading-indicator">
+                    <div class="loading-spinner"><img src="icon-loading.svg" alt=""></div>
+                </div>
+                <h2>Search in Progress</h2>
+            </div>
+        </div>
+
+        <!--NO RESULT STATE-->
+        <div class="app-state state-hidden" id="no-results-state" >
+            <div class="state-content">
+                <h2>No search result found!</h2>
+                <p>Try searching for a different location</p>
+            </div>
+        </div>
+
+        <!--ERROR STATE-->
+        <div class="app-state state-hidden" id="error-state">
+            <div class="state-content">
+                <div class="error-icon"><img src="icon-error.svg" alt=""></div>
+                <h2>Something went wrong</h2>
+                <p>We couldn't connect to the server (API error).Please try again in a few moment</p>
+                <button class="retry-button"><img src="icon-retry.svg" alt="">Retry</button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
